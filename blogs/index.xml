@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blogs on 我的Blog</title>
+    <link>http://example.org/blogs/</link>
+    <description>Recent content in Blogs on 我的Blog</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 12 Jan 2026 21:50:25 +0800</lastBuildDate>
+    <atom:link href="http://example.org/blogs/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hello_world</title>
+      <link>http://example.org/blogs/hello_world/</link>
+      <pubDate>Mon, 12 Jan 2026 21:50:25 +0800</pubDate>
+      <guid>http://example.org/blogs/hello_world/</guid>
+      <description>&lt;p&gt;这是我的第一篇博客文章。&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
